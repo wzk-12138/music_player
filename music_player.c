@@ -7,11 +7,12 @@
 #define MAX_ARTIST_LEN 100    // 歌手名称最大长度
 #define MAX_ALBUM_LEN 100     // 专辑名称最大长度
 
-// 歌曲信息结构体
-typedef struct {
-    char name[50];      // 歌曲名称
-    char artist[50];   // 歌手
-    char album[50];    // 专辑
+// Model: 歌曲结构体
+typedef struct Song {
+    char name[MAX_NAME_LEN];
+    char artist[MAX_ARTIST_LEN];
+    char album[MAX_ALBUM_LEN];
+    int duration;  // 单位为秒
 } Song;
 
 // 链表节点（用于存储歌曲列表）
